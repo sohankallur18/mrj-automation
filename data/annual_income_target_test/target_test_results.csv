@@ -1,0 +1,2 @@
+Target,Live Index,Test A Requested Index,Test A Actual,Test A Result,Test A Exception,Test B Requested Index,Test B Actual,Test B Result,Test B Exception
+30 Lakh to 50 Lakh Annually,8,8,EXCEPTION ('20 Lakh to 30 Lakh Annually' is not in list),SELECTION EXCEPTION,'20 Lakh to 30 Lakh Annually' is not in list,9,EXCEPTION ('30 Lakh to 50 Lakh Annually' is not in list),SELECTION EXCEPTION,'30 Lakh to 50 Lakh Annually' is not in list

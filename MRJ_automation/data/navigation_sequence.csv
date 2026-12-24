@@ -1,0 +1,30 @@
+Sequence,AutomationID,Name,Type
+1,FF_TB_02,,Edit
+2,FF_TB_03,,Edit
+3,FF_CB_04,Member Basic Information,ComboBox
+4,FF_CD_05,,ComboBox
+5,FF_CB_06,,ComboBox
+6,FF_CB_07,,ComboBox
+7,FF_CB_08,,ComboBox
+8,FF_TB_09,,Edit
+9,FF_TB_10,,Edit
+10,FF_CB_11,,ComboBox
+11,FF_TB_12,Religious and Astro Information,Edit
+12,FF_CB_13,,ComboBox
+13,FF_CB_14,,ComboBox
+14,FF_CB_15,RAI Code,ComboBox
+15,FF_CB_16,,ComboBox
+16,FF_CB_17,,ComboBox
+17,FF_CB_18,,ComboBox
+18,FF_CB_19,Pada,ComboBox
+19,FF_TB_20,PHI Code,Edit
+20,FF_CB_21,Weight,ComboBox
+21,FF_CB_22,Height,ComboBox
+22,FF_CB_23,Diet,ComboBox
+23,FF_CB_24,Any Disability,ComboBox
+24,FF_CB_25,Health Info,ComboBox
+25,FF_TB_26,Father Status,Edit
+26,FF_CB_27,Children Girl,ComboBox
+27,FF_TB_28,,Edit
+28,FF_CB_29,,ComboBox
+29,FF_TB_30,,Edit

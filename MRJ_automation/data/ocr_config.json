@@ -1,0 +1,10 @@
+{
+  "tesseract": {
+    "enabled": true,
+    "executable": "tesseract"
+  },
+  "paddleocr": {
+    "enabled": true,
+    "python_executable": ".venv\\Scripts\\python.exe"
+  }
+}

@@ -1,0 +1,58 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Python bytecode & tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & local environment files
+.env
+.env.*
+!.env.example
+
+# Local binaries & executables
+MPF.exe
+*.exe
+
+# Backups, logs, and temporary files
+*.bak
+*.tmp
+*.log
+MRJ_automation/logs/
+MRJ_automation/runtime/
+MRJ_automation/screenshots/
+
+# Large runtime snapshots & historical pipeline logs
+MRJ_automation/data/source_snapshots/
+MRJ_automation/data/pipeline_runs/
+
+# Runtime / sample / test artifacts that may contain applicant records
+MRJ_automation/data/phase_6b/
+MRJ_automation/data/phase_6c/
+MRJ_automation/data/phase_6d/
+MRJ_automation/data/phase_6e/
+MRJ_automation/data/phase_7b/
+MRJ_automation/data/phase_7d/
+MRJ_automation/data/test_payloads/
+MRJ_automation/data/test_payload_capture/
+MRJ_automation/data/ocr_benchmark/
+MRJ_automation/data/dropdown_history.json
+MRJ_automation/data/annual_income_ui_diagnostic/
+MRJ_automation/data/phase_7a/form_field_mapping.json.bak
+MRJ_automation/data/phase_7a/7a_diagnostic
+MRJ_automation/data/phase_7a/form_field_mapping_report.*
+MRJ_automation/data/phase_7a/live_verification_report.*
+MRJ_automation/data/phase_7a/special_dropdown_diagnostic_report.txt
+
+# OS & IDE files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

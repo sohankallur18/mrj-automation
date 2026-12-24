@@ -1,0 +1,25 @@
+{
+    "validated": true,
+    "source_roi": {
+        "left": 521,
+        "top": 232,
+        "right": 1055,
+        "bottom": 692,
+        "width": 534,
+        "height": 460
+    },
+    "screen": {
+        "width": 1920,
+        "height": 1080
+    },
+    "validation_state": {
+        "roi_within_screen": true,
+        "left_alignment": "PASS",
+        "right_source_text_containment": "PASS",
+        "right_form_excluded": "PASS",
+        "shift_details_excluded": "PASS",
+        "source_text_fully_contained": "PASS",
+        "capture_validation": "PASS",
+        "ocr_validation": "PASS"
+    }
+}

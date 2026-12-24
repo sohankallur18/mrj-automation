@@ -1,0 +1,581 @@
+{
+  "schema_version": "7A.1",
+  "application": "MPF Form Filling",
+  "mapping_status": "READY_FOR_REVIEW",
+  "field_count": 38,
+  "mapped_count": 38,
+  "unmapped_count": 0,
+  "ambiguous_count": 0,
+  "mappings": {
+    "App No": {
+      "control_type": "TEXT_INPUT",
+      "name": "03:39:43",
+      "automation_id": "FF_TB_01",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / SendKeys",
+      "confidence": "HIGH"
+    },
+    "MBI Code": {
+      "control_type": "TEXT_INPUT",
+      "name": "",
+      "automation_id": "FF_TB_02",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / SendKeys",
+      "confidence": "HIGH"
+    },
+    "Full Name": {
+      "control_type": "TEXT_INPUT",
+      "name": "",
+      "automation_id": "FF_TB_03",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / SendKeys",
+      "confidence": "HIGH"
+    },
+    "Gender": {
+      "control_type": "DROPDOWN",
+      "name": "Member Basic Information",
+      "automation_id": "FF_CB_04",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "DOB": {
+      "control_type": "DATE_PICKER",
+      "name": "",
+      "automation_id": "FF_CD_05",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / Calendar Navigation",
+      "confidence": "HIGH"
+    },
+    "Marital Status": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_06",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "State": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_07",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "District": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_08",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Taluk": {
+      "control_type": "TEXT_INPUT",
+      "name": "",
+      "automation_id": "FF_TB_09",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / SendKeys",
+      "confidence": "HIGH"
+    },
+    "Pincode": {
+      "control_type": "TEXT_INPUT",
+      "name": "",
+      "automation_id": "FF_TB_10",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / SendKeys",
+      "confidence": "HIGH"
+    },
+    "House Type": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_11",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "RAI Code": {
+      "control_type": "TEXT_INPUT",
+      "name": "Religious and Astro Information",
+      "automation_id": "FF_TB_12",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / SendKeys",
+      "confidence": "HIGH"
+    },
+    "Mother Tongue": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_13",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Religion": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_14",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Cast": {
+      "control_type": "DROPDOWN",
+      "name": "RAI Code",
+      "automation_id": "FF_CB_15",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "SubCast": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_16",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Nakshatra": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_17",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Rashi": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_18",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Pada": {
+      "control_type": "DROPDOWN",
+      "name": "Pada",
+      "automation_id": "FF_CB_19",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "PHI Code": {
+      "control_type": "TEXT_INPUT",
+      "name": "PHI Code",
+      "automation_id": "FF_TB_20",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / SendKeys",
+      "confidence": "HIGH"
+    },
+    "Health Info": {
+      "control_type": "DROPDOWN",
+      "name": "Health Info",
+      "automation_id": "FF_CB_21",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Any Disability": {
+      "control_type": "DROPDOWN",
+      "name": "Any Disability",
+      "automation_id": "FF_CB_22",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Diet": {
+      "control_type": "DROPDOWN",
+      "name": "Diet",
+      "automation_id": "FF_CB_23",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Height": {
+      "control_type": "DROPDOWN",
+      "name": "Height",
+      "automation_id": "FF_CB_24",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Weight": {
+      "control_type": "DROPDOWN",
+      "name": "Weight",
+      "automation_id": "FF_CB_25",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "FAI Code": {
+      "control_type": "TEXT_INPUT",
+      "name": "Father Status",
+      "automation_id": "FF_TB_26",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / SendKeys",
+      "confidence": "HIGH"
+    },
+    "Father Status": {
+      "control_type": "DROPDOWN",
+      "name": "Children Girl",
+      "automation_id": "FF_CB_27",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Father Name": {
+      "control_type": "TEXT_INPUT",
+      "name": "",
+      "automation_id": "FF_TB_28",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / SendKeys",
+      "confidence": "HIGH"
+    },
+    "Mother Status": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_29",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Mother Name": {
+      "control_type": "TEXT_INPUT",
+      "name": "",
+      "automation_id": "FF_TB_30",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / SendKeys",
+      "confidence": "HIGH"
+    },
+    "Sister": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_31",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Brother": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_32",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Children Boy": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_33",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Children Girl": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_34",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "ECI Code": {
+      "control_type": "TEXT_INPUT",
+      "name": "Education",
+      "automation_id": "FF_TB_35",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "ValuePattern / SendKeys",
+      "confidence": "HIGH"
+    },
+    "Education": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_36",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Emp Status": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_37",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    },
+    "Annual Income": {
+      "control_type": "DROPDOWN",
+      "name": "",
+      "automation_id": "FF_CB_38",
+      "class_name": "",
+      "framework_id": "",
+      "rect": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "interaction_method": "SelectionItemPattern / ValuePattern / UI Keyboard",
+      "confidence": "HIGH"
+    }
+  }
+}

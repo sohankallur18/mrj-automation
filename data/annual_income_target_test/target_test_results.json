@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-08-17T02:09:42Z",
+  "control_info": {
+    "automation_id": "FF_CB_38",
+    "control_type": "ComboBox"
+  },
+  "live_options": [
+    "Upto 1 Lakh",
+    "1 Lakh to 2 Lakh Annually",
+    "2 Lakh to 4 Lakh Annually",
+    "4 Lakh to 7 Lakh Annually",
+    "7 Lakh to 10 Lakh Annually",
+    "10 Lakh to 15 Lakh Annually",
+    "15 Lakh to 20 Lakh Annually",
+    "20 Lakh to 30 Lakh Annually",
+    "30 Lakh to 50 Lakh Annually",
+    "50 Lakh to 75 Lakh Annually",
+    "75 Lakh to 1 Core Annually",
+    "1 Core & Above Annually",
+    "Dont Like To Specify",
+    "Not Applicable"
+  ],
+  "test_targets": [
+    "30 Lakh to 50 Lakh Annually"
+  ],
+  "results": [
+    {
+      "target": "30 Lakh to 50 Lakh Annually",
+      "live_index": 8,
+      "test_a_requested_index": 8,
+      "test_a_actual": "EXCEPTION ('20 Lakh to 30 Lakh Annually' is not in list)",
+      "test_a_result": "SELECTION EXCEPTION",
+      "test_a_exception": "'20 Lakh to 30 Lakh Annually' is not in list",
+      "test_b_requested_index": 9,
+      "test_b_actual": "EXCEPTION ('30 Lakh to 50 Lakh Annually' is not in list)",
+      "test_b_result": "SELECTION EXCEPTION",
+      "test_b_exception": "'30 Lakh to 50 Lakh Annually' is not in list"
+    }
+  ]
+}
